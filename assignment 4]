@@ -4,70 +4,49 @@ for pizza in pizzas:
     print(f"I like {pizza} pizza.")
 
 print("\nI really love pizza!")
-4-2. 
-python
-Copy code
+
 animals = ['dog', 'cat', 'rabbit']
 
 for animal in animals:
     print(f"A {animal} would make a great pet.")
 
 print("\nAny of these animals would make a great pet!")
-4-3. Counting to Twenty
-python
-Copy code
+
 for number in range(1, 21):
     print(number)
-4-4. One Million
-python
-Copy code
 
-4-5. Summing a Million
-python
-Copy code
+
 numbers = list(range(1, 1000001))
 
 print(min(numbers)) 
 print(max(numbers)) 
 print(sum(numbers))  
-4-6. Odd Numbers
-python
-Copy code
+
 odd_numbers = list(range(1, 21, 2))
 
 for number in odd_numbers:
     print(number)
-4-7. Threes
-python
-Copy code
+
 threes = list(range(3, 31, 3))
 
 for number in threes:
     print(number)
-4-8. Cubes
-python
-Copy code
+
 for number in range(1, 11):
     cube = number ** 3
     print(cube)
-4-9. Cube Comprehension
-python
-Copy code
+
 cubes = [number**3 for number in range(1, 11)]
 
 for cube in cubes:
     print(cube)
-4-10. Slices
-python
-Copy code
+
 cubes = [number**3 for number in range(1, 11)]
 
 print("The first three items in the list are:", cubes[:3])
 print("Three items from the middle of the list are:", cubes[3:6])
 print("The last three items in the list are:", cubes[-3:])
-4-11. My Pizzas, Your Pizzas
-python
-Copy code
+
 pizzas = ['pepperoni', 'margherita', 'bbq chicken']
 friend_pizzas = pizzas[:]
 
@@ -81,9 +60,7 @@ for pizza in pizzas:
 print("\nMy friend’s favorite pizzas are:")
 for pizza in friend_pizzas:
     print(pizza)
-4-12. More Loops
-python
-Copy code
+
 foods = ['pasta', 'salad', 'burger']
 
 print("My favorite foods are:")
@@ -96,9 +73,7 @@ friend_foods.append('tacos')
 
 for food in friend_foods:
     print(food)
-4-13. Buffet
-python
-Copy code
+
 menu = ('pancakes', 'waffles', 'eggs', 'bacon', 'toast')
 
 print("Original menu:")
@@ -110,8 +85,7 @@ menu = ('french toast', 'waffles', 'eggs', 'fruit', 'toast')
 print("\nUpdated menu:")
 for item in menu:
     print(item)
-4-14. PEP 8
-Skim through the PEP 8 style guide to get familiar with Python's coding style:
+
 
 Use 4-space indentation
 
@@ -121,31 +95,25 @@ Use descriptive variable names
 
 Use blank lines sparingly for separation
 
-4-15. Code Review for PEP 8
-Here are 3 updated exercises with PEP 8 styling:
 
 Example 1: 4-1 (Pizzas)
-python
-Copy code
+
 pizzas = ['pepperoni', 'margherita', 'bbq chicken']
 
 for pizza in pizzas:
     print(f"I like {pizza} pizza.")
 
 print("\nI really love pizza!")
-Example 2: 4-5 (Summing a Million)
-python
-Copy code
+
 numbers = list(range(1, 1000001))
 
 print(min(numbers))
 print(max(numbers))
 print(sum(numbers))
-Example 3: 4-10 (Slices)
-python
-Copy code
+
 cubes = [number ** 3 for number in range(1, 11)]
 
 print("The first three items in the list are:", cubes[:3])
 print("Three items from the middle of the list are:", cubes[3:6])
+
 print("The last three items in the list are:", cubes[-3:])
